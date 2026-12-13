@@ -1,0 +1,52 @@
+[
+  {
+    "target": "Y1",
+    "fold": 1,
+    "max_additivity_error": 6.834114901721478e-05
+  },
+  {
+    "target": "Y1",
+    "fold": 2,
+    "max_additivity_error": 5.37186861038208e-05
+  },
+  {
+    "target": "Y1",
+    "fold": 3,
+    "max_additivity_error": 3.898488648701459e-05
+  },
+  {
+    "target": "Y1",
+    "fold": 4,
+    "max_additivity_error": 4.833610728383064e-05
+  },
+  {
+    "target": "Y1",
+    "fold": 5,
+    "max_additivity_error": 5.8948411606252193e-05
+  },
+  {
+    "target": "Y2",
+    "fold": 1,
+    "max_additivity_error": 4.917522892355919e-05
+  },
+  {
+    "target": "Y2",
+    "fold": 2,
+    "max_additivity_error": 4.3985433876514435e-05
+  },
+  {
+    "target": "Y2",
+    "fold": 3,
+    "max_additivity_error": 7.771328091621399e-05
+  },
+  {
+    "target": "Y2",
+    "fold": 4,
+    "max_additivity_error": 5.25815412402153e-05
+  },
+  {
+    "target": "Y2",
+    "fold": 5,
+    "max_additivity_error": 3.21120023727417e-05
+  }
+]

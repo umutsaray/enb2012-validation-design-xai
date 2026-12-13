@@ -1,0 +1,922 @@
+[
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "Linear",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "Linear",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "Linear",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "Linear",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "Linear",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "Ridge",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "Ridge",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "Ridge",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "Ridge",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "Ridge",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "RandomForest",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "RandomForest",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "RandomForest",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "RandomForest",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "RandomForest",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "XGBoost",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "XGBoost",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "XGBoost",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "XGBoost",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "XGBoost",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "SVR",
+    "fold": 1,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.13350925983052034,
+    "support_vectors": 519
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "SVR",
+    "fold": 2,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.13370782053636102,
+    "support_vectors": 518
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "SVR",
+    "fold": 3,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.13364150713264042,
+    "support_vectors": 526
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "SVR",
+    "fold": 4,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.13367869172787125,
+    "support_vectors": 543
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "SVR",
+    "fold": 5,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.1335465174740857,
+    "support_vectors": 522
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "MLP",
+    "fold": 1,
+    "n_transformed_features": 14,
+    "n_iter": 2566,
+    "loss": 2.8185255096872542e-05
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "MLP",
+    "fold": 2,
+    "n_transformed_features": 14,
+    "n_iter": 2800,
+    "loss": 3.2557714763403683e-05
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "MLP",
+    "fold": 3,
+    "n_transformed_features": 14,
+    "n_iter": 2524,
+    "loss": 2.5883078050168795e-05
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "MLP",
+    "fold": 4,
+    "n_transformed_features": 14,
+    "n_iter": 2975,
+    "loss": 2.716423429178703e-05
+  },
+  {
+    "scheme": "random5",
+    "target": "Y1",
+    "model": "MLP",
+    "fold": 5,
+    "n_transformed_features": 14,
+    "n_iter": 718,
+    "loss": 8.841948070426237e-05
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "Linear",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "Linear",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "Linear",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "Linear",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "Linear",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "Ridge",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "Ridge",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "Ridge",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "Ridge",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "Ridge",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "RandomForest",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "RandomForest",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "RandomForest",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "RandomForest",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "RandomForest",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "XGBoost",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "XGBoost",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "XGBoost",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "XGBoost",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "XGBoost",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "SVR",
+    "fold": 1,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.13350925983052034,
+    "support_vectors": 567
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "SVR",
+    "fold": 2,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.13370782053636102,
+    "support_vectors": 562
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "SVR",
+    "fold": 3,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.13364150713264042,
+    "support_vectors": 562
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "SVR",
+    "fold": 4,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.13367869172787125,
+    "support_vectors": 557
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "SVR",
+    "fold": 5,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.1335465174740857,
+    "support_vectors": 557
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "MLP",
+    "fold": 1,
+    "n_transformed_features": 14,
+    "n_iter": 1051,
+    "loss": 9.716863756371836e-05
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "MLP",
+    "fold": 2,
+    "n_transformed_features": 14,
+    "n_iter": 1100,
+    "loss": 9.519646832301196e-05
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "MLP",
+    "fold": 3,
+    "n_transformed_features": 14,
+    "n_iter": 2892,
+    "loss": 5.233915376420918e-05
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "MLP",
+    "fold": 4,
+    "n_transformed_features": 14,
+    "n_iter": 3000,
+    "loss": 4.0890786948579506e-05
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "MLP",
+    "fold": 5,
+    "n_transformed_features": 14,
+    "n_iter": 3000,
+    "loss": 4.583391952763103e-05
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "Linear",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "Linear",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "Linear",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "Linear",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "Linear",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "Ridge",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "Ridge",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "Ridge",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "Ridge",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "Ridge",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "RandomForest",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "RandomForest",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "RandomForest",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "RandomForest",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "RandomForest",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "XGBoost",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "XGBoost",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "XGBoost",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "XGBoost",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "XGBoost",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "SVR",
+    "fold": 1,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.1336166722588823,
+    "support_vectors": 433
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "SVR",
+    "fold": 2,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.1336166722588823,
+    "support_vectors": 401
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "SVR",
+    "fold": 3,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.1336166722588823,
+    "support_vectors": 476
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "SVR",
+    "fold": 4,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.1336166722588823,
+    "support_vectors": 541
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "SVR",
+    "fold": 5,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.13361667225888227,
+    "support_vectors": 537
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "MLP",
+    "fold": 1,
+    "n_transformed_features": 14,
+    "n_iter": 2697,
+    "loss": 2.364183150602134e-05
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "MLP",
+    "fold": 2,
+    "n_transformed_features": 14,
+    "n_iter": 1855,
+    "loss": 2.7513055511169912e-05
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "MLP",
+    "fold": 3,
+    "n_transformed_features": 14,
+    "n_iter": 3000,
+    "loss": 2.2655694865657397e-05
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "MLP",
+    "fold": 4,
+    "n_transformed_features": 14,
+    "n_iter": 2219,
+    "loss": 2.6184845362640375e-05
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "MLP",
+    "fold": 5,
+    "n_transformed_features": 14,
+    "n_iter": 2214,
+    "loss": 2.5014808763446176e-05
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "Linear",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "Linear",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "Linear",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "Linear",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "Linear",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "Ridge",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "Ridge",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "Ridge",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "Ridge",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "Ridge",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "RandomForest",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "RandomForest",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "RandomForest",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "RandomForest",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "RandomForest",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "XGBoost",
+    "fold": 1,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "XGBoost",
+    "fold": 2,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "XGBoost",
+    "fold": 3,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "XGBoost",
+    "fold": 4,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "XGBoost",
+    "fold": 5,
+    "n_transformed_features": 14
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "SVR",
+    "fold": 1,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.1336166722588823,
+    "support_vectors": 490
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "SVR",
+    "fold": 2,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.1336166722588823,
+    "support_vectors": 490
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "SVR",
+    "fold": 3,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.1336166722588823,
+    "support_vectors": 553
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "SVR",
+    "fold": 4,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.1336166722588823,
+    "support_vectors": 577
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "SVR",
+    "fold": 5,
+    "n_transformed_features": 14,
+    "gamma_effective": 0.13361667225888227,
+    "support_vectors": 584
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "MLP",
+    "fold": 1,
+    "n_transformed_features": 14,
+    "n_iter": 978,
+    "loss": 0.00010094729838967295
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "MLP",
+    "fold": 2,
+    "n_transformed_features": 14,
+    "n_iter": 2242,
+    "loss": 4.546470099282207e-05
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "MLP",
+    "fold": 3,
+    "n_transformed_features": 14,
+    "n_iter": 740,
+    "loss": 9.11609788456198e-05
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "MLP",
+    "fold": 4,
+    "n_transformed_features": 14,
+    "n_iter": 3000,
+    "loss": 3.7785783719125036e-05
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "MLP",
+    "fold": 5,
+    "n_transformed_features": 14,
+    "n_iter": 2310,
+    "loss": 4.023255194240494e-05
+  }
+]

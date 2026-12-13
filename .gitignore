@@ -1,0 +1,7 @@
+/*.xlsx
+code/analysis_outputs/
+code/figures/
+code/stderr.txt
+__pycache__/
+.venv/
+*.pyc

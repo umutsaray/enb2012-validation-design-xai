@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying manuscript."
+title: "ENB2012 validation design and explainable machine learning"
+authors:
+  - family-names: Saray
+    given-names: Umut
+    orcid: "https://orcid.org/0000-0003-3339-6876"
+license: MIT
+version: "1.0.0"
+date-released: 2026-12-13
+repository-code: "https://github.com/umutsaray/enb2012-validation-design-xai"

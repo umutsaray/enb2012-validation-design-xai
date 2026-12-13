@@ -1,0 +1,83 @@
+2026-12-13T20:50:30.708710+03:00
+{
+  "shape": [
+    768,
+    10
+  ],
+  "missing": 0,
+  "duplicate_rows": 0,
+  "duplicate_inputs": 0,
+  "geometry_groups": 12,
+  "group_sizes": {
+    "0": 64,
+    "1": 64,
+    "2": 64,
+    "3": 64,
+    "4": 64,
+    "5": 64,
+    "6": 64,
+    "7": 64,
+    "8": 64,
+    "9": 64,
+    "10": 64,
+    "11": 64
+  },
+  "sha256": "0089fcffc1415e41e2ff63730cca5280efe54fc43d722dfde1b0aaa808e35dc4",
+  "surface_identity_max_error": 0.0,
+  "seeds": {
+    "split": 42,
+    "model": 2026,
+    "shap_plot": 2718
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.0",
+    "xgboost": "3.4.1",
+    "shap": "0.52.0",
+    "matplotlib": "3.11.1",
+    "seaborn": "0.13.2"
+  }
+}
+[
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "MLP",
+    "fold": 4,
+    "category": "ConvergenceWarning",
+    "message": "lbfgs failed to converge after 3000 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=3000).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+  },
+  {
+    "scheme": "random5",
+    "target": "Y2",
+    "model": "MLP",
+    "fold": 5,
+    "category": "ConvergenceWarning",
+    "message": "lbfgs failed to converge after 3000 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=3000).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y1",
+    "model": "MLP",
+    "fold": 3,
+    "category": "ConvergenceWarning",
+    "message": "lbfgs failed to converge after 3000 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=3000).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+  },
+  {
+    "scheme": "geometry5",
+    "target": "Y2",
+    "model": "MLP",
+    "fold": 4,
+    "category": "ConvergenceWarning",
+    "message": "lbfgs failed to converge after 3000 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=3000).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html"
+  }
+]
+TreeSHAP Y1 and Y2 FutureWarning: The NumPy global RNG was seeded by calling `np.random.seed`. In a future version this function will no longer use the global RNG. Pass `rng` explicitly to opt-in to the new behaviour and silence this warning.
+KernelSHAP refits (see random5 Y2 folds 4 and 5 above)
+39: FutureWarning: The NumPy global RNG was seeded by calling `np.random.seed`. In a future version this function will no longer use the global RNG. Pass `rng` explicitly to opt-in to the new behaviour and silence this warning.
+606: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+606: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+39: FutureWarning: The NumPy global RNG was seeded by calling `np.random.seed`. In a future version this function will no longer use the global RNG. Pass `rng` explicitly to opt-in to the new behaviour and silence this warning.

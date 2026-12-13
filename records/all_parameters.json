@@ -1,0 +1,461 @@
+{
+  "Linear": {
+    "memory": null,
+    "steps": [
+      [
+        "preprocess",
+        "ColumnTransformer(sparse_threshold=0,\n                  transformers=[('numeric', StandardScaler(),\n                                 ['X1', 'X2', 'X3', 'X4', 'X5', 'X7']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['X6', 'X8'])])"
+      ],
+      [
+        "model",
+        "LinearRegression()"
+      ]
+    ],
+    "transform_input": null,
+    "verbose": false,
+    "preprocess": "ColumnTransformer(sparse_threshold=0,\n                  transformers=[('numeric', StandardScaler(),\n                                 ['X1', 'X2', 'X3', 'X4', 'X5', 'X7']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['X6', 'X8'])])",
+    "model": "LinearRegression()",
+    "preprocess__n_jobs": null,
+    "preprocess__remainder": "drop",
+    "preprocess__sparse_threshold": 0,
+    "preprocess__transformer_weights": null,
+    "preprocess__transformers": [
+      [
+        "numeric",
+        "StandardScaler()",
+        [
+          "X1",
+          "X2",
+          "X3",
+          "X4",
+          "X5",
+          "X7"
+        ]
+      ],
+      [
+        "categorical",
+        "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+        [
+          "X6",
+          "X8"
+        ]
+      ]
+    ],
+    "preprocess__verbose": false,
+    "preprocess__verbose_feature_names_out": true,
+    "preprocess__numeric": "StandardScaler()",
+    "preprocess__categorical": "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+    "preprocess__numeric__copy": true,
+    "preprocess__numeric__with_mean": true,
+    "preprocess__numeric__with_std": true,
+    "preprocess__categorical__categories": "auto",
+    "preprocess__categorical__drop": "first",
+    "preprocess__categorical__dtype": "<class 'numpy.float64'>",
+    "preprocess__categorical__feature_name_combiner": "concat",
+    "preprocess__categorical__handle_unknown": "ignore",
+    "preprocess__categorical__max_categories": null,
+    "preprocess__categorical__min_frequency": null,
+    "preprocess__categorical__sparse_output": false,
+    "model__copy_X": true,
+    "model__fit_intercept": true,
+    "model__n_jobs": null,
+    "model__positive": false,
+    "model__tol": 1e-06
+  },
+  "Ridge": {
+    "memory": null,
+    "steps": [
+      [
+        "preprocess",
+        "ColumnTransformer(sparse_threshold=0,\n                  transformers=[('numeric', StandardScaler(),\n                                 ['X1', 'X2', 'X3', 'X4', 'X5', 'X7']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['X6', 'X8'])])"
+      ],
+      [
+        "model",
+        "Ridge()"
+      ]
+    ],
+    "transform_input": null,
+    "verbose": false,
+    "preprocess": "ColumnTransformer(sparse_threshold=0,\n                  transformers=[('numeric', StandardScaler(),\n                                 ['X1', 'X2', 'X3', 'X4', 'X5', 'X7']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['X6', 'X8'])])",
+    "model": "Ridge()",
+    "preprocess__n_jobs": null,
+    "preprocess__remainder": "drop",
+    "preprocess__sparse_threshold": 0,
+    "preprocess__transformer_weights": null,
+    "preprocess__transformers": [
+      [
+        "numeric",
+        "StandardScaler()",
+        [
+          "X1",
+          "X2",
+          "X3",
+          "X4",
+          "X5",
+          "X7"
+        ]
+      ],
+      [
+        "categorical",
+        "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+        [
+          "X6",
+          "X8"
+        ]
+      ]
+    ],
+    "preprocess__verbose": false,
+    "preprocess__verbose_feature_names_out": true,
+    "preprocess__numeric": "StandardScaler()",
+    "preprocess__categorical": "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+    "preprocess__numeric__copy": true,
+    "preprocess__numeric__with_mean": true,
+    "preprocess__numeric__with_std": true,
+    "preprocess__categorical__categories": "auto",
+    "preprocess__categorical__drop": "first",
+    "preprocess__categorical__dtype": "<class 'numpy.float64'>",
+    "preprocess__categorical__feature_name_combiner": "concat",
+    "preprocess__categorical__handle_unknown": "ignore",
+    "preprocess__categorical__max_categories": null,
+    "preprocess__categorical__min_frequency": null,
+    "preprocess__categorical__sparse_output": false,
+    "model__alpha": 1.0,
+    "model__copy_X": true,
+    "model__fit_intercept": true,
+    "model__max_iter": null,
+    "model__positive": false,
+    "model__random_state": null,
+    "model__solver": "auto",
+    "model__tol": 0.0001
+  },
+  "RandomForest": {
+    "memory": null,
+    "steps": [
+      [
+        "preprocess",
+        "ColumnTransformer(sparse_threshold=0,\n                  transformers=[('numeric', 'passthrough',\n                                 ['X1', 'X2', 'X3', 'X4', 'X5', 'X7']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['X6', 'X8'])])"
+      ],
+      [
+        "model",
+        "RandomForestRegressor(n_estimators=500, n_jobs=1, random_state=2026)"
+      ]
+    ],
+    "transform_input": null,
+    "verbose": false,
+    "preprocess": "ColumnTransformer(sparse_threshold=0,\n                  transformers=[('numeric', 'passthrough',\n                                 ['X1', 'X2', 'X3', 'X4', 'X5', 'X7']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['X6', 'X8'])])",
+    "model": "RandomForestRegressor(n_estimators=500, n_jobs=1, random_state=2026)",
+    "preprocess__n_jobs": null,
+    "preprocess__remainder": "drop",
+    "preprocess__sparse_threshold": 0,
+    "preprocess__transformer_weights": null,
+    "preprocess__transformers": [
+      [
+        "numeric",
+        "passthrough",
+        [
+          "X1",
+          "X2",
+          "X3",
+          "X4",
+          "X5",
+          "X7"
+        ]
+      ],
+      [
+        "categorical",
+        "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+        [
+          "X6",
+          "X8"
+        ]
+      ]
+    ],
+    "preprocess__verbose": false,
+    "preprocess__verbose_feature_names_out": true,
+    "preprocess__numeric": "passthrough",
+    "preprocess__categorical": "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+    "preprocess__categorical__categories": "auto",
+    "preprocess__categorical__drop": "first",
+    "preprocess__categorical__dtype": "<class 'numpy.float64'>",
+    "preprocess__categorical__feature_name_combiner": "concat",
+    "preprocess__categorical__handle_unknown": "ignore",
+    "preprocess__categorical__max_categories": null,
+    "preprocess__categorical__min_frequency": null,
+    "preprocess__categorical__sparse_output": false,
+    "model__bootstrap": true,
+    "model__ccp_alpha": 0.0,
+    "model__criterion": "squared_error",
+    "model__max_depth": null,
+    "model__max_features": 1.0,
+    "model__max_leaf_nodes": null,
+    "model__max_samples": null,
+    "model__min_impurity_decrease": 0.0,
+    "model__min_samples_leaf": 1,
+    "model__min_samples_split": 2,
+    "model__min_weight_fraction_leaf": 0.0,
+    "model__monotonic_cst": null,
+    "model__n_estimators": 500,
+    "model__n_jobs": 1,
+    "model__oob_score": false,
+    "model__random_state": 2026,
+    "model__verbose": 0,
+    "model__warm_start": false
+  },
+  "XGBoost": {
+    "memory": null,
+    "steps": [
+      [
+        "preprocess",
+        "ColumnTransformer(sparse_threshold=0,\n                  transformers=[('numeric', 'passthrough',\n                                 ['X1', 'X2', 'X3', 'X4', 'X5', 'X7']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['X6', 'X8'])])"
+      ],
+      [
+        "model",
+        "XGBRegressor(base_score=None, booster=None, callbacks=None,\n             colsample_bylevel=None, colsample_bynode=None,\n             colsample_bytree=1.0, device=None, early_stopping_rounds=None,\n             enable_categorical=True, eval_metric=None, feature_types=None,\n             feature_weights=None, gamma=None, grow_policy=None,\n             importance_type=None, interaction_constraints=None,\n             learning_rate=0.05, max_bin=None, max_cat_threshold=None,\n             max_cat_to_onehot=None, max_delta_step=None, max_depth=3,\n             max_leaves=None, min_child_weight=None, missing=nan,\n             monotone_constraints=None, multi_strategy=None, n_estimators=600,\n             n_jobs=1, num_parallel_tree=None, ...)"
+      ]
+    ],
+    "transform_input": null,
+    "verbose": false,
+    "preprocess": "ColumnTransformer(sparse_threshold=0,\n                  transformers=[('numeric', 'passthrough',\n                                 ['X1', 'X2', 'X3', 'X4', 'X5', 'X7']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['X6', 'X8'])])",
+    "model": "XGBRegressor(base_score=None, booster=None, callbacks=None,\n             colsample_bylevel=None, colsample_bynode=None,\n             colsample_bytree=1.0, device=None, early_stopping_rounds=None,\n             enable_categorical=True, eval_metric=None, feature_types=None,\n             feature_weights=None, gamma=None, grow_policy=None,\n             importance_type=None, interaction_constraints=None,\n             learning_rate=0.05, max_bin=None, max_cat_threshold=None,\n             max_cat_to_onehot=None, max_delta_step=None, max_depth=3,\n             max_leaves=None, min_child_weight=None, missing=nan,\n             monotone_constraints=None, multi_strategy=None, n_estimators=600,\n             n_jobs=1, num_parallel_tree=None, ...)",
+    "preprocess__n_jobs": null,
+    "preprocess__remainder": "drop",
+    "preprocess__sparse_threshold": 0,
+    "preprocess__transformer_weights": null,
+    "preprocess__transformers": [
+      [
+        "numeric",
+        "passthrough",
+        [
+          "X1",
+          "X2",
+          "X3",
+          "X4",
+          "X5",
+          "X7"
+        ]
+      ],
+      [
+        "categorical",
+        "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+        [
+          "X6",
+          "X8"
+        ]
+      ]
+    ],
+    "preprocess__verbose": false,
+    "preprocess__verbose_feature_names_out": true,
+    "preprocess__numeric": "passthrough",
+    "preprocess__categorical": "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+    "preprocess__categorical__categories": "auto",
+    "preprocess__categorical__drop": "first",
+    "preprocess__categorical__dtype": "<class 'numpy.float64'>",
+    "preprocess__categorical__feature_name_combiner": "concat",
+    "preprocess__categorical__handle_unknown": "ignore",
+    "preprocess__categorical__max_categories": null,
+    "preprocess__categorical__min_frequency": null,
+    "preprocess__categorical__sparse_output": false,
+    "model__objective": "reg:squarederror",
+    "model__base_score": null,
+    "model__booster": null,
+    "model__callbacks": null,
+    "model__colsample_bylevel": null,
+    "model__colsample_bynode": null,
+    "model__colsample_bytree": 1.0,
+    "model__device": null,
+    "model__early_stopping_rounds": null,
+    "model__enable_categorical": true,
+    "model__eval_metric": null,
+    "model__feature_types": null,
+    "model__feature_weights": null,
+    "model__gamma": null,
+    "model__grow_policy": null,
+    "model__importance_type": null,
+    "model__interaction_constraints": null,
+    "model__learning_rate": 0.05,
+    "model__max_bin": null,
+    "model__max_cat_threshold": null,
+    "model__max_cat_to_onehot": null,
+    "model__max_delta_step": null,
+    "model__max_depth": 3,
+    "model__max_leaves": null,
+    "model__min_child_weight": null,
+    "model__missing": NaN,
+    "model__monotone_constraints": null,
+    "model__multi_strategy": null,
+    "model__n_estimators": 600,
+    "model__n_jobs": 1,
+    "model__num_parallel_tree": null,
+    "model__random_state": 2026,
+    "model__reg_alpha": null,
+    "model__reg_lambda": 1.0,
+    "model__sampling_method": null,
+    "model__scale_pos_weight": null,
+    "model__subsample": 1.0,
+    "model__tree_method": "hist",
+    "model__validate_parameters": null,
+    "model__verbosity": null
+  },
+  "SVR": {
+    "memory": null,
+    "steps": [
+      [
+        "preprocess",
+        "ColumnTransformer(sparse_threshold=0,\n                  transformers=[('numeric', StandardScaler(),\n                                 ['X1', 'X2', 'X3', 'X4', 'X5', 'X7']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['X6', 'X8'])])"
+      ],
+      [
+        "model",
+        "SVR(C=100.0)"
+      ]
+    ],
+    "transform_input": null,
+    "verbose": false,
+    "preprocess": "ColumnTransformer(sparse_threshold=0,\n                  transformers=[('numeric', StandardScaler(),\n                                 ['X1', 'X2', 'X3', 'X4', 'X5', 'X7']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['X6', 'X8'])])",
+    "model": "SVR(C=100.0)",
+    "preprocess__n_jobs": null,
+    "preprocess__remainder": "drop",
+    "preprocess__sparse_threshold": 0,
+    "preprocess__transformer_weights": null,
+    "preprocess__transformers": [
+      [
+        "numeric",
+        "StandardScaler()",
+        [
+          "X1",
+          "X2",
+          "X3",
+          "X4",
+          "X5",
+          "X7"
+        ]
+      ],
+      [
+        "categorical",
+        "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+        [
+          "X6",
+          "X8"
+        ]
+      ]
+    ],
+    "preprocess__verbose": false,
+    "preprocess__verbose_feature_names_out": true,
+    "preprocess__numeric": "StandardScaler()",
+    "preprocess__categorical": "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+    "preprocess__numeric__copy": true,
+    "preprocess__numeric__with_mean": true,
+    "preprocess__numeric__with_std": true,
+    "preprocess__categorical__categories": "auto",
+    "preprocess__categorical__drop": "first",
+    "preprocess__categorical__dtype": "<class 'numpy.float64'>",
+    "preprocess__categorical__feature_name_combiner": "concat",
+    "preprocess__categorical__handle_unknown": "ignore",
+    "preprocess__categorical__max_categories": null,
+    "preprocess__categorical__min_frequency": null,
+    "preprocess__categorical__sparse_output": false,
+    "model__C": 100.0,
+    "model__cache_size": 200,
+    "model__coef0": 0.0,
+    "model__degree": 3,
+    "model__epsilon": 0.1,
+    "model__gamma": "scale",
+    "model__kernel": "rbf",
+    "model__max_iter": -1,
+    "model__shrinking": true,
+    "model__tol": 0.001,
+    "model__verbose": false
+  },
+  "MLP": {
+    "memory": null,
+    "steps": [
+      [
+        "preprocess",
+        "ColumnTransformer(sparse_threshold=0,\n                  transformers=[('numeric', StandardScaler(),\n                                 ['X1', 'X2', 'X3', 'X4', 'X5', 'X7']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['X6', 'X8'])])"
+      ],
+      [
+        "model",
+        "TransformedTargetRegressor(regressor=MLPRegressor(alpha=0.001,\n                                                  hidden_layer_sizes=(100, 50),\n                                                  max_fun=100000, max_iter=3000,\n                                                  random_state=2026,\n                                                  solver='lbfgs', tol=1e-06),\n                           transformer=StandardScaler())"
+      ]
+    ],
+    "transform_input": null,
+    "verbose": false,
+    "preprocess": "ColumnTransformer(sparse_threshold=0,\n                  transformers=[('numeric', StandardScaler(),\n                                 ['X1', 'X2', 'X3', 'X4', 'X5', 'X7']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['X6', 'X8'])])",
+    "model": "TransformedTargetRegressor(regressor=MLPRegressor(alpha=0.001,\n                                                  hidden_layer_sizes=(100, 50),\n                                                  max_fun=100000, max_iter=3000,\n                                                  random_state=2026,\n                                                  solver='lbfgs', tol=1e-06),\n                           transformer=StandardScaler())",
+    "preprocess__n_jobs": null,
+    "preprocess__remainder": "drop",
+    "preprocess__sparse_threshold": 0,
+    "preprocess__transformer_weights": null,
+    "preprocess__transformers": [
+      [
+        "numeric",
+        "StandardScaler()",
+        [
+          "X1",
+          "X2",
+          "X3",
+          "X4",
+          "X5",
+          "X7"
+        ]
+      ],
+      [
+        "categorical",
+        "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+        [
+          "X6",
+          "X8"
+        ]
+      ]
+    ],
+    "preprocess__verbose": false,
+    "preprocess__verbose_feature_names_out": true,
+    "preprocess__numeric": "StandardScaler()",
+    "preprocess__categorical": "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+    "preprocess__numeric__copy": true,
+    "preprocess__numeric__with_mean": true,
+    "preprocess__numeric__with_std": true,
+    "preprocess__categorical__categories": "auto",
+    "preprocess__categorical__drop": "first",
+    "preprocess__categorical__dtype": "<class 'numpy.float64'>",
+    "preprocess__categorical__feature_name_combiner": "concat",
+    "preprocess__categorical__handle_unknown": "ignore",
+    "preprocess__categorical__max_categories": null,
+    "preprocess__categorical__min_frequency": null,
+    "preprocess__categorical__sparse_output": false,
+    "model__check_inverse": true,
+    "model__func": null,
+    "model__inverse_func": null,
+    "model__regressor__activation": "relu",
+    "model__regressor__alpha": 0.001,
+    "model__regressor__batch_size": "auto",
+    "model__regressor__beta_1": 0.9,
+    "model__regressor__beta_2": 0.999,
+    "model__regressor__early_stopping": false,
+    "model__regressor__epsilon": 1e-08,
+    "model__regressor__hidden_layer_sizes": [
+      100,
+      50
+    ],
+    "model__regressor__learning_rate": "constant",
+    "model__regressor__learning_rate_init": 0.001,
+    "model__regressor__loss": "squared_error",
+    "model__regressor__max_fun": 100000,
+    "model__regressor__max_iter": 3000,
+    "model__regressor__momentum": 0.9,
+    "model__regressor__n_iter_no_change": 10,
+    "model__regressor__nesterovs_momentum": true,
+    "model__regressor__power_t": 0.5,
+    "model__regressor__random_state": 2026,
+    "model__regressor__shuffle": true,
+    "model__regressor__solver": "lbfgs",
+    "model__regressor__tol": 1e-06,
+    "model__regressor__validation_fraction": 0.1,
+    "model__regressor__verbose": false,
+    "model__regressor__warm_start": false,
+    "model__regressor": "MLPRegressor(alpha=0.001, hidden_layer_sizes=(100, 50), max_fun=100000,\n             max_iter=3000, random_state=2026, solver='lbfgs', tol=1e-06)",
+    "model__transformer__copy": true,
+    "model__transformer__with_mean": true,
+    "model__transformer__with_std": true,
+    "model__transformer": "StandardScaler()"
+  }
+}

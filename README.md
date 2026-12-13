@@ -11,7 +11,7 @@ We compared six machine learning models for predicting heating and cooling loads
 - `code/` contains the analysis, SHAP, plotting and export scripts.
 - `records/` contains fold assignments, predictions, metrics, statistical tests, SHAP summaries and run logs.
 - `supplementary/` contains the archived hyperparameter workbook and figure package.
-- `figures/` contains manuscript Figures 2–4 at 600 DPI.
+- `figures/` contains manuscript Figures 2–5 at 600 DPI.
 
 ## Reproduction
 
@@ -26,7 +26,7 @@ python -m pip install -r requirements.txt
 python reproduce.py ENB2012_data.xlsx
 ```
 
-The script writes the regenerated workbook, PDF and Figures 2–4 to the repository root. Intermediate outputs go to `code/analysis_outputs/` and `code/figures/`. Check the input SHA-256 in `records/run_log.txt` before comparing runs. Hardware and numerical libraries can affect L-BFGS.
+The script writes the regenerated workbook, PDF and the original v1.0.0 Figures 2–4 to the repository root. Intermediate outputs go to `code/analysis_outputs/` and `code/figures/`. Check the input SHA-256 in `records/run_log.txt` before comparing runs. Hardware and numerical libraries can affect L-BFGS.
 
 ## Supplementary analyses after v1.0.0
 
@@ -40,16 +40,28 @@ python code/review_files.py
 
 The first command calculates Protocol B geometry errors, Protocol C (12-fold leave-one-geometry-out), paired MLP iteration limits and TreeSHAP for the 100 recorded KernelSHAP rows per target. Protocol A XGBoost fits use the original training indices and are checked against the archived predictions. Spearman uses average ranks for ties. The original A/B records remain in place.
 
-The second command renders the revised Figure 3, Figure 5 and supplementary panels at 600 DPI. The third updates the files in `supplementary/` and `figures/`. The revised Figure 3 supersedes the archived Figure 3 for the review analyses. The original `reproduce.py` workflow remains available for v1.0.0.
+The second command renders the revised Figure 3, Figure 4 and supplementary panels at 600 DPI. The third updates the files in `supplementary/` and `figures/`. The revised Figure 3 supersedes the archived Figure 3 for the review analyses. The original `reproduce.py` workflow remains available for v1.0.0.
 
 In a Git clone with the v1.0.0 tag, run `python code/verify_review.py` to regenerate [the verification report](VERIFICATION_REPORT_v1.1.md). Use a byte-preserving checkout (core.autocrlf=false) for SHA-256 checks. The supplementary analyses are included in v1.1.0.
 
-## Manuscript map
+## Manuscript ↔ repository
+
+| Manuscript | Repository file |
+|---|---|
+| Figure 2 | [`Figure2_correlation.png`](figures/Figure2_correlation.png) |
+| Figure 3 | [`Figure3_mlp_oof_A_vs_B.png`](figures/Figure3_mlp_oof_A_vs_B.png) |
+| Figure 4 | [`Figure5_geometry_rmse.png`](figures/Figure5_geometry_rmse.png) |
+| Figure 5 | [`Figure4_shap_summary.png`](figures/Figure4_shap_summary.png) |
+| Table 6 | [`summary_metrics_protocolC.csv`](records/summary_metrics_protocolC.csv) (Protocol C) + [`summary_metrics.csv`](records/summary_metrics.csv) (Protocol B pooled) |
+| Table 7 | [`wilcoxon_holm.csv`](records/wilcoxon_holm.csv) |
+| Table 8 | [`shap_mean_abs.csv`](records/shap_mean_abs.csv) |
+
+[`Figure3_mlp_oof.png`](figures/Figure3_mlp_oof.png) is the original Figure 3 from v1.0.0.
 
 - Table 1 is an author-curated literature review. Figure 1 is an independently prepared workflow diagram.
-- code/run_analysis.py defines Table 2 estimators, computes Table 3 descriptive statistics, Tables 4–5 cross-validation results and Table 6 paired tests, and draws Figure 2. Each model pipeline learns transformations on training data only.
-- Table 7 combines TreeSHAP from run_analysis.py with KernelSHAP from code/explain_mlp.py. Dummy contributions are summed before absolute values. KernelSHAP operates on the eight original inputs. The two explanation scales are not directly comparable.
-- code/make_figures.py draws Figures 3 and 4 only. code/export.py assembles records, the four workbook sheets and the supplementary plates.
+- code/run_analysis.py defines Table 2 estimators, computes Table 3 descriptive statistics, Tables 4–5 cross-validation results and Table 7 paired tests, and draws Figure 2. Each model pipeline learns transformations on training data only.
+- Table 8 combines TreeSHAP from run_analysis.py with KernelSHAP from code/explain_mlp.py. Dummy contributions are summed before absolute values. KernelSHAP operates on the eight original inputs. The two explanation scales are not directly comparable.
+- code/make_figures.py draws Figures 3–5 across both workflows. code/export.py assembles records, the four workbook sheets and the supplementary plates.
 
 ## Record conventions
 

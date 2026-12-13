@@ -1,4 +1,4 @@
-"""Run from the unpacked archive with a local UCI workbook."""
+"""Run from the repository root with a local UCI workbook."""
 from pathlib import Path
 import subprocess
 import sys

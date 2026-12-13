@@ -9,3 +9,8 @@ license: MIT
 version: "1.0.0"
 date-released: 2026-12-13
 repository-code: "https://github.com/umutsaray/enb2012-validation-design-xai"
+doi: "10.5281/zenodo.25163171"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25163172"
+    description: "Version 1.0.0"

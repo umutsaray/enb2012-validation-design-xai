@@ -26,6 +26,22 @@ python reproduce.py ENB2012_data.xlsx
 
 The script writes the regenerated workbook, PDF and Figures 2–4 to the repository root. Intermediate outputs go to `code/analysis_outputs/` and `code/figures/`. Check the input SHA-256 in `records/run_log.txt` before comparing runs. Hardware and numerical libraries can affect L-BFGS.
 
+## Supplementary analyses after v1.0.0
+
+Use the archived A/B records in a fresh checkout. Run the following from the repository root with the same environment and source workbook.
+
+```bash
+python code/review.py ENB2012_data.xlsx
+python code/make_figures.py --review
+python code/review_files.py
+```
+
+The first command calculates Protocol B geometry errors, Protocol C (12-fold leave-one-geometry-out), paired MLP iteration limits and TreeSHAP for the 100 recorded KernelSHAP rows per target. Protocol A XGBoost fits use the original training indices and are checked against the archived predictions. Spearman uses average ranks for ties. The original A/B records remain in place.
+
+The second command renders the revised Figure 3, Figure 5 and supplementary panels at 600 DPI. The third updates the files in `supplementary/` and `figures/`. The revised Figure 3 supersedes the archived Figure 3 for the review analyses. The original `reproduce.py` workflow remains available for v1.0.0.
+
+In a Git clone with the v1.0.0 tag, run `python code/verify_review.py` to regenerate [the verification report](VERIFICATION_REPORT_v1.1.md). Use a byte-preserving checkout (core.autocrlf=false) for SHA-256 checks. The DOI below identifies the archived release. The additional analyses are not part of that release.
+
 ## Manuscript map
 
 - Table 1 is an author-curated literature review. Figure 1 is an independently prepared workflow diagram.

@@ -1,5 +1,7 @@
 # Explainable Machine Learning for Building Heating and Cooling Load Prediction: A Comparative Analysis of Ensemble and Kernel-Based Models
 
+**Concept DOI (all versions)** [10.5281/zenodo.25163171](https://doi.org/10.5281/zenodo.25163171)
+
 Manuscript submitted to *Applied Computational Intelligence and Soft Computing* (Wiley)
 
 We compared six machine learning models for predicting heating and cooling loads across 768 simulated building designs in ENB2012. Protocol A used shuffled five-fold cross-validation, while Protocol B used five-fold GroupKFold to hold out entire geometries across 12 groups. For both loads, the multilayer perceptron (MLP) had the lowest mean RMSE under Protocol A and ridge regression had the lowest under Protocol B. The MLP’s mean heating-load RMSE rose from 0.4126 to 10.2018 when entire geometries were held out. These results and the SHAP explanations describe predictive associations and do not establish causality.
@@ -40,7 +42,7 @@ The first command calculates Protocol B geometry errors, Protocol C (12-fold lea
 
 The second command renders the revised Figure 3, Figure 5 and supplementary panels at 600 DPI. The third updates the files in `supplementary/` and `figures/`. The revised Figure 3 supersedes the archived Figure 3 for the review analyses. The original `reproduce.py` workflow remains available for v1.0.0.
 
-In a Git clone with the v1.0.0 tag, run `python code/verify_review.py` to regenerate [the verification report](VERIFICATION_REPORT_v1.1.md). Use a byte-preserving checkout (core.autocrlf=false) for SHA-256 checks. The DOI below identifies the archived release. The additional analyses are not part of that release.
+In a Git clone with the v1.0.0 tag, run `python code/verify_review.py` to regenerate [the verification report](VERIFICATION_REPORT_v1.1.md). Use a byte-preserving checkout (core.autocrlf=false) for SHA-256 checks. The supplementary analyses are included in v1.1.0.
 
 ## Manuscript map
 

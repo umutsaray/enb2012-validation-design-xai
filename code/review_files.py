@@ -34,19 +34,29 @@ for i,row in enumerate(ws.rows,1):
         if i>1 and c.column>=8:c.number_format='0.000000'
 ws.auto_filter.ref=ws.dimensions
 book.save(x)
+def update_guide(doc,toc):
+    page=doc[0]
+    for rect in [(20,95,570,450),(20,720,570,790)]:
+        page.add_redact_annot(rect)
+    page.apply_redactions()
+    for _,title,num in toc:
+        y=123+37*(num-1)
+        page.insert_text((38,y),f'{num:02d}',fontsize=13,fontname='hebo',color=(.02,.41,.43))
+        page.insert_text((82,y),title,fontsize=13,fontname='hebo',color=(.07,.19,.31))
+        page.draw_line((38,y+11),(557,y+11),color=(.8,.87,.89))
+    doc.set_toc(toc)
+
 p=next(sup.glob('Supplementary_File_3*.pdf'))
 doc=pdf.open(p)
 if len(doc) in (6,9):
     if len(doc)==9:
         doc.delete_pages(6,8)
-        doc[0].add_redact_annot((32,720,561,788))
-        doc[0].apply_redactions()
+
     titles=['MLP residuals   /   Protocol A','Geometry RMSE   /   Protocol C','MLP convergence sensitivity']
-    toc=doc.get_toc()[:5]
+    toc=[[1,'Figure guide',1]]+[r for r in doc.get_toc() if 2<=r[2]<=6]
     navy=(.07,.19,.31)
     teal=(.02,.41,.43)
     for i,t in enumerate(titles):
-        doc[0].insert_text((38,735+i*19),f'0{i+7}     '+t,fontsize=11,fontname='hebo',color=navy)
         toc.append([1,t,i+7])
         page=doc.new_page(width=595,height=842)
         page.insert_text((38,36),'SUPPLEMENTARY FILE 3     /     ENB2012',fontsize=10,fontname='hebo',color=teal)
@@ -59,7 +69,7 @@ if len(doc) in (6,9):
         'Paired fold RMSE for the original limits (3,000 iterations and 100,000 function evaluations) and extended limits (20,000 and 200,000). Both runs use the same splits and seed. Overlapping markers indicate similar values.'][i]
         assert page.insert_textbox((38,[395,510,510][i],557,700),caption,fontsize=11,color=navy)>0
         page.insert_text((38,815),'HEATING AND COOLING LOAD PREDICTION                                                    0'+str(7+i),fontsize=10,fontname='hebo',color=teal)
-    doc.set_toc(toc)
+    update_guide(doc,toc)
     content=doc.tobytes(deflate=True,garbage=3)
     doc.close()
     p.write_bytes(content)

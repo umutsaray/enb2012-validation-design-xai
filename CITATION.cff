@@ -6,11 +6,7 @@ authors:
     given-names: Umut
     orcid: "https://orcid.org/0000-0003-3339-6876"
 license: MIT
-version: "1.0.0"
+version: "1.1.0"
 date-released: 2026-12-13
 repository-code: "https://github.com/umutsaray/enb2012-validation-design-xai"
 doi: "10.5281/zenodo.25163171"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.25163172"
-    description: "Version 1.0.0"

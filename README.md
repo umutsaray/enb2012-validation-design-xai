@@ -60,7 +60,7 @@ The parameter sheet lists estimator settings including defaults. Parameters list
 ## How to cite
 
 - Manuscript: Saray, U. Explainable Machine Learning for Building Heating and Cooling Load Prediction: A Comparative Analysis of Ensemble and Kernel-Based Models. Manuscript submitted for publication. Article DOI pending acceptance.
-- Software: Saray, U. (2026). ENB2012 validation design and explainable machine learning (v1.0.0). Zenodo. Version DOI [10.5281/zenodo.25163172](https://doi.org/10.5281/zenodo.25163172). Concept DOI for all versions [10.5281/zenodo.25163171](https://doi.org/10.5281/zenodo.25163171).
+- Software: Saray, U. (2026). ENB2012 validation design and explainable machine learning (v1.1.0). Zenodo. Version DOI [10.5281/zenodo.25164308](https://doi.org/10.5281/zenodo.25164308). Concept DOI for all versions [10.5281/zenodo.25163171](https://doi.org/10.5281/zenodo.25163171).
 
 ## License
 

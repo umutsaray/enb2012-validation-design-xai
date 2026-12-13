@@ -10,3 +10,7 @@ version: "1.1.0"
 date-released: 2026-12-13
 repository-code: "https://github.com/umutsaray/enb2012-validation-design-xai"
 doi: "10.5281/zenodo.25163171"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25164308"
+    description: "Version 1.1.0"

@@ -1,0 +1,22 @@
+{
+  "upload_type": "software",
+  "title": "ENB2012 validation design and explainable machine learning",
+  "creators": [
+    {
+      "name": "Saray, Umut",
+      "affiliation": "Sivas Cumhuriyet University",
+      "orcid": "0000-0003-3339-6876"
+    }
+  ],
+  "license": "MIT",
+  "description": "We compared six machine learning models for predicting heating and cooling loads across 768 simulated building designs in ENB2012. Protocol A used shuffled five-fold cross-validation, while Protocol B used five-fold GroupKFold to hold out entire geometries across 12 groups. For both loads, the multilayer perceptron (MLP) had the lowest mean RMSE under Protocol A and ridge regression had the lowest under Protocol B. The MLP’s mean heating-load RMSE rose from 0.4126 to 10.2018 when entire geometries were held out. These results and the SHAP explanations describe predictive associations and do not establish causality.",
+  "keywords": [
+    "machine learning",
+    "explainable AI",
+    "SHAP",
+    "cross-validation",
+    "building energy",
+    "ENB2012",
+    "reproducibility"
+  ]
+}
